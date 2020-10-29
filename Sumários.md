@@ -2,6 +2,7 @@
 - [Aula 02 - Linguagem JavaScript. Introdução](#aula-02---linguagem-javascript-introdução)
 - [Aula 03 - Linguagem JavaScript: tipos primitivos e objetos](#aula-03---linguagem-javascript-tipos-primitivos-e-objetos)
 - [Aula 04 - Linguagem JavaScript. Funções](#aula-04---linguagem-javascript-funções)
+- [Aula 05 - Linguagem JavaScript. Funções (continuação)](#aula-05---linguagem-javascript-funções-continuação)
 
 ---
 
@@ -181,3 +182,45 @@ _16-10-2020 (09:30/11h00 - Zoom)_
 
 ---
 
+# Aula 05 - Linguagem JavaScript. Funções (continuação)
+
+_22-10-2020 (14:00/17h00 - E.1.08/Zoom)_
+
+- Função Construtora - Chamada realizada com o operador prefixo `new`
+  - O operador `new` altera o significado do `this` que refere o objeto criado;
+  - O construtor retorna implicitamente o novo objeto (`this`) a não ser que haja retorno explícito;
+  - Função Construtora --- tem uma propriedade explícita `prototype`;
+  - Utilização de `Function::call()` para chamar um construtor "base"
+  - Modo `strict`
+
+- _Prototypes_
+  - Objeto ––– `constructor` –––> função Construtora (código) ––– `prototype` –––> objeto Protótipo.
+  - O protótipo tem a semântica do padrão de desenho Prototype
+  - O protótipo serve de “modelo” à criação de novos objetos
+  - Cada objeto tem uma propriedade implícita que refere o seu protótipo.
+  - Exemplos de atualização do `prototype` e reflexo nos objetos com esse `prototype`
+  - __proto__ -- !!!!Não standard!!!!!!
+  - `Object.create(prototipo)` -- cria um novo objeto cujo protótipo é o parâmetro recebido
+
+- _Properties Lookup_ (**o objeto tem precedência sobre o protótipo**)
+  - Primeiro procura no objeto uma propriedade com o nome igual
+  - Caso não encontre, então procura no prototype uma propriedade com esse nome prototype chain
+  - Sobreposição de propriedades e comportamento do _prototype chain_
+  - Acesso ao protótipo de um objeto: `obj.constructor.prototype` ou `Object.getPrototypeOf(obj)`
+
+- A maioria das funções par manipulação de _arrays_ estão no seu prototype. Exemplos de utilização: `filter`, `foreach`, `push`, `pop`, `map`
+
+- É possível acrescentar ou alterar comportamento a um "tipo" através do seu *prototype*.
+
+- Nas _arrow functions_ comportamento relativo ao `this` altera-se: **o `this` de uma _arrow function_ é sempre o `this` que existia no momento da definição**. Sendo assim o `this` não muda dependendo da forma como a função é chamada
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-2021i-LEIC51D/commit/d8c11f954a0da480d6f852b28a37d5ff3d37ae59)
+- [Vídeo da aula](https://videoconf-colibri.zoom.us/rec/share/l42DgmkrHBIf8o_JzzY3PJ7aAkTl8En3MEYpKd6dnFMvrx2Lul3xhrHrWhV875oD.gZQR2I1eu248n46q)
+- [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html) - *Methods and prototypes*
+- [TPC 03](TPC#tpc-03)
+
+---
