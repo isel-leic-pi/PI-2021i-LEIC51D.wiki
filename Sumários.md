@@ -1,6 +1,7 @@
 - [Aula 01 - Apresentação](#aula-01---apresentação)
 - [Aula 02 - Linguagem JavaScript. Introdução](#aula-02---linguagem-javascript-introdução)
 - [Aula 03 - Linguagem JavaScript: tipos primitivos e objetos](#aula-03---linguagem-javascript-tipos-primitivos-e-objetos)
+- [Aula 04 - Linguagem JavaScript. Funções](#aula-04---linguagem-javascript-funções)
 
 ---
 
@@ -134,7 +135,49 @@ _15-10-2020 (14:00/17h00 - E.1.08/Zoom)_
 - [Código da aula](https://github.com/isel-leic-pi/PI-2021i-LEIC51D/commit/5d762bafb488616d14d92fba7782e3d2ccecc5ba)
 - [Vídeo da aula](https://videoconf-colibri.zoom.us/rec/share/R1T_6JNVCVLnaCocky6S3pTQoKbGUB7jZ5gFth8B-tlCHVFjK68I1woL4EhzngQD.v-hV4eRDMtI8Aevk)
 - [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
-- [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
 - [TPC 02](TPC#tpc-02)
 
 ---
+
+# Aula 04 - Linguagem JavaScript. Funções
+
+_16-10-2020 (09:30/11h00 - Zoom)_
+
+- Funções
+  - As funções são declaradas como literais que criam um valor função. 3 formas:
+    - função sem nome - definição de função - e.g. `function () {}` (função anónima)
+    - função com nome - declaração de função - e.g. `function foo()` {}
+    - _arrow function_ e.g. `() => {}` (função anónima)
+  - Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+  - Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+  - O nome da variável que refere uma função != da propriedade name dessa função
+  - O número de argumentos (parâmetros atuais), não tem que coincidir com o número de parâmetros formais.
+
+  - Invocação de funções
+    - *Scope* (visibilidade) de uma função e de um bloco.
+    - *Closure* de uma função:
+      - Criado um novo por cada invocação da função
+      - Pode ter um tempo de vida superior à execução dessa chamada à função, se ficarem acessíveis internas funções criadas nessa chamada
+
+    - Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+    - `arguments` é uma coleção com o mesmo comportamento de _array_ mas sem os seus métodos
+    - `this` é o objeto corrente na chamada à função. Este objeto depende da forma com o a função é chamada.
+
+  - 4 formas de chamar uma função:
+    1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
+    2. Como um método -- this igual ao target e.g. `target.methodName()`
+    3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+    4. Através dos métodos `function.apply()` ou `function.call()`
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-2021i-LEIC51D/commit/190459237a8d56071a67e30ba67138df76619a63)
+- [Vídeo da aula](https://videoconf-colibri.zoom.us/rec/share/n_r9_-Mi2DK756ZF6GlQTJonC3BjrdJIGNnFaSZ_6_RA6fLUjBM-IjuJTVtf0Whv.cOzRj_pTeFeKqXyI)
+- [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+- [strict mode](http://devdocs.io/javascript/strict_mode)
+- [TPC 02](TPC#tpc-02)
+
+---
+
