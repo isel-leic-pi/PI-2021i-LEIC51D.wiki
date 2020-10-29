@@ -1,5 +1,6 @@
 - [Aula 01 - Apresentação](#aula-01---apresentação)
 - [Aula 02 - Linguagem JavaScript. Introdução](#aula-02---linguagem-javascript-introdução)
+- [Aula 03 - Linguagem JavaScript: tipos primitivos e objetos](#aula-03---linguagem-javascript-tipos-primitivos-e-objetos)
 
 ---
 
@@ -71,6 +72,29 @@ _09-10-2020 (09:30/11h00 - Zoom)_
 - operador `typeof` e `instanceof`
 - **template strings** -- suporte para _expression interpolation_ `=>` `${expression}`
 
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-2021i-LEIC51D/commit/feb92ccc2db45e972bbb42a17b85136724b61237)
+- [Vídeo da aula](https://videoconf-colibri.zoom.us/rec/share/UJ0Bz7J_BtpdMY06kWkwaxJdqGOZin1-AYH9gPPi8gL1ZTiVZOC2Pa7AssXpl8hd.oXHDnYdlomPDn0z3)
+- [Node.js](https://nodejs.org/)
+- [V8 wiki](https://v8.dev/docs)
+- [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf) - Especificação/norma da linguagem JavaScript (aka. ECMAScript)
+- [npm](https://www.npmjs.com/)
+- [nodeschool.io](https://nodeschool.io/)
+- [TPC 01](TPC#tpc-01)
+
+---
+
+# Aula 03 - Linguagem JavaScript: tipos primitivos e objetos
+
+_15-10-2020 (14:00/17h00 - E.1.08/Zoom)_
+
+- Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
+- Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
+- operador `typeof` e `instanceof`
+- **template strings** -- suporte para _expression interpolation_ `=>` `${expression}`
+
 - Objetos
   - Um **objeto** em JavaScript é um contentor de pares nome-valor!
   - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
@@ -80,22 +104,37 @@ _09-10-2020 (09:30/11h00 - Zoom)_
     - *Dot notation*: - `obj.propName`
       - Apenas pode ser usada para acesso a propriedades com nomes que são identificadores válidos
     - *Subscript notation*
-      - Aceder a uma **propriedade** com nome dado por uma expressão: `obj[e´xp]`
+      - Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
       - Pode ser usada para acesso a propriedades cujo nome não é um identificador válido
       - Chamar um método com nome dado por uma expressão: `obj[exp]()`
   - Introspeção sobre objetos em Javascript  (comparação com Reflexão via .Net ou Java):
     - Enumeração sobre nomes das propriedades  de um objeto – `for(var key in objRef)`
 
+- _Arrays_
+  - Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined
+  - Crescem automaticamente, como List do Java ou .Net
+  - Não são tipificados, logo são heterogéneos.
+  - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
+  - A principal diferença para os objetos é que têm uma propriedade `length` que é alterada automaticamente.
+
+- Funções
+  - As funções são declaradas como literais que criam um valor função. 3 formas:
+    - função sem nome - definição de função - e.g. `function () {}` (função anónima)
+    - função com nome - declaração de função - e.g. `function foo()` {}
+    - _arrow function_ e.g. `() => {}` (função anónima)
+  - Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+  - Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+  - O nome da variável que refere uma função != da propriedade name dessa função
+  - O número de argumentos (parâmetros atuais), não tem que coincidir com o número de parâmetros formais.
+
 ---
+
 **Recursos**
 
-- [Código da aula]()
-- [Vídeo da aula](https://videoconf-colibri.zoom.us/rec/share/UJ0Bz7J_BtpdMY06kWkwaxJdqGOZin1-AYH9gPPi8gL1ZTiVZOC2Pa7AssXpl8hd.oXHDnYdlomPDn0z3)
-- [Node.js](https://nodejs.org/)
-- [V8 wiki](https://v8.dev/docs)
-- [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf) - Especificação/norma da linguagem JavaScript (aka. ECMAScript)
-- [npm](https://www.npmjs.com/)
-- [nodeschool.io](https://nodeschool.io/)
-- [TPC 01](TPC#tpc-01)
+- [Código da aula](https://github.com/isel-leic-pi/PI-2021i-LEIC51D/commit/5d762bafb488616d14d92fba7782e3d2ccecc5ba)
+- [Vídeo da aula](https://videoconf-colibri.zoom.us/rec/share/R1T_6JNVCVLnaCocky6S3pTQoKbGUB7jZ5gFth8B-tlCHVFjK68I1woL4EhzngQD.v-hV4eRDMtI8Aevk)
+- [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
+- [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+- [TPC 02](TPC#tpc-02)
 
 ---
