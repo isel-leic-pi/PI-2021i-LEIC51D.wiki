@@ -5,7 +5,7 @@
 * [Notícias](Notícias)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
-* Trabalho Prático
+* [Trabalho Prático](TrabalhoPrático)
 * [Bibliografia](Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
   * [Página da [Unidade curricular de PI](https://2021moodle.isel.pt/course/view.php?id=5631)
@@ -13,6 +13,7 @@
 * Slack
   * [*Workspace* da Unidade Curricular](https://join.slack.com/t/isel-leic-pi-2020-1/shared_invite/zt-htt6i3o2-~Ia~7nPbzgHovVdi0dpnZw)
   * *Channel* da turma [#li51d-lfalcao](https://isel-leic-pi-2020-1.slack.com/archives/C01BVC6FVB6)
+* [Educast Channel](https://educast.fccn.pt/channels/7363/clips?locale=en)
 
 ## Docente
 
